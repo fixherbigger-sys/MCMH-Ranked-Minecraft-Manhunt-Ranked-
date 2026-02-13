@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "mcmhranked",
+  "version": "1.0.0",
+  "name": "MCMH Ranked",
+  "description": "A comprehensive ranked Minecraft Manhunt system with matchmaking, AI practice mode, custom bot builder, leaderboards, and more!",
+  "authors": [
+    "MCMH Team"
+  ],
+  "contact": {
+    "homepage": "https://mcmhranked.com",
+    "sources": "https://github.com/mcmhranked/mod"
+  },
+  "license": "MIT",
+  "icon": "assets/mcmhranked/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mcmhranked.MCMHRanked"
+    ]
+  },
+  "mixins": [
+    "mcmhranked.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  }
+}

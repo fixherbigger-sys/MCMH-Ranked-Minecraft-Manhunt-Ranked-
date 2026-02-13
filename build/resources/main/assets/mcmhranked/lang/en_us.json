@@ -1,0 +1,13 @@
+{
+  "key.mcmhranked.open_menu": "Open MCMH Ranked Menu",
+  "category.mcmhranked.general": "MCMH Ranked",
+  "gui.mcmhranked.main_menu.title": "MCMH Ranked",
+  "gui.mcmhranked.main_menu.quick_play": "Quick Play",
+  "gui.mcmhranked.main_menu.practice": "Practice Mode",
+  "gui.mcmhranked.main_menu.friends": "Friends",
+  "gui.mcmhranked.main_menu.leaderboard": "Leaderboard",
+  "gui.mcmhranked.main_menu.profile": "Profile",
+  "gui.mcmhranked.main_menu.settings": "Settings",
+  "message.mcmhranked.queue.joined": "Joined ranked queue",
+  "message.mcmhranked.queue.left": "Left ranked queue"
+}
